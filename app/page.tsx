@@ -1,7 +1,7 @@
 import { TrackerData, trackerData } from '../lib/data';
 
 const TrackerCard = ({ title, value, delta }: { title: string; value: number; delta: number }) => (
-  <div className="bg-white p-4 rounded shadow-md">
+  <div className="bg-white p-5 rounded shadow-md">
     <h3 className="text-lg font-bold">{title}</h3>
     <p className="text-3xl font-bold">{value.toLocaleString()}</p>
     <p className={`text-sm ${delta > 0 ? 'text-red-600' : 'text-green-600'}`}>
